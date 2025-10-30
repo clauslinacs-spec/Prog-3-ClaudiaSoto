@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi primera página</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1 id="rojo" style="color: red;">Soy Claudia Soto.</h1>
+  <p>Esta es mi gatita Agatha.</p>
+  <img src="Agatha.jpg" alt="Foto de Agatha">
+  <button onclick="cambiarTexto()">Cambiar texto</button>
+  <h2 class="rojo">Contacto</h2>
+<form id="formulario-contacto">
+  <label for="nombre">Nombre:</label><br>
+  <input type="text" id="nombre" name="nombre" required><br><br>
+
+  <label for="email">Correo electrónico:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="mensaje">Mensaje:</label><br>
+  <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+
+  <button type="submit">Enviar</button>
+</form>
+
+<p id="respuesta"></p>
+</body>
+</html>

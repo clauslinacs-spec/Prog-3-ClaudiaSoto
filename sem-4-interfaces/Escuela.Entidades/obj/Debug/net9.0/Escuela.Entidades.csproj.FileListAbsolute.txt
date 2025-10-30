@@ -1,0 +1,12 @@
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\bin\Debug\net9.0\Escuela.Entidades.deps.json
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\bin\Debug\net9.0\Escuela.Entidades.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\bin\Debug\net9.0\Escuela.Entidades.pdb
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.AssemblyInfoInputs.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.AssemblyInfo.cs
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.csproj.CoreCompileInputs.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.sourcelink.json
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\refint\Escuela.Entidades.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\Escuela.Entidades.pdb
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-4-interfaces\Escuela.Entidades\obj\Debug\net9.0\ref\Escuela.Entidades.dll

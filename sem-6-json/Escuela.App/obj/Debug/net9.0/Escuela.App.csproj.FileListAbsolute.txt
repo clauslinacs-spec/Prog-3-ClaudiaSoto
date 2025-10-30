@@ -1,0 +1,6 @@
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.App\obj\Debug\net9.0\Escuela.App.csproj.AssemblyReference.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.App\obj\Debug\net9.0\Escuela.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.App\obj\Debug\net9.0\Escuela.App.AssemblyInfoInputs.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.App\obj\Debug\net9.0\Escuela.App.AssemblyInfo.cs
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.App\obj\Debug\net9.0\Escuela.App.csproj.CoreCompileInputs.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.App\obj\Debug\net9.0\Escuela.App.sourcelink.json

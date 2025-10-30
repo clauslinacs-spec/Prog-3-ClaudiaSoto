@@ -1,0 +1,13 @@
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\bin\Debug\net9.0\Escuela.Datos.deps.json
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\bin\Debug\net9.0\Escuela.Datos.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\bin\Debug\net9.0\Escuela.Datos.pdb
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.AssemblyInfoInputs.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.AssemblyInfo.cs
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.csproj.CoreCompileInputs.cache
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.sourcelink.json
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\refint\Escuela.Datos.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.pdb
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\ref\Escuela.Datos.dll
+C:\Users\claus\OneDrive\Escritorio\programacion-3\Claudia-Soto\sem-6-json\Escuela.Datos\obj\Debug\net9.0\Escuela.Datos.csproj.AssemblyReference.cache
